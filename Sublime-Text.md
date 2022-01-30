@@ -9,13 +9,17 @@
 - `/Japanize` `.jp` Files to `Default`
 - Delete `.jp` file extension
 
-## ConvertToUTF8
+## Packages
+### ConvertToUTF8
 
-## Emmet
+### Emmet
 
-## SideBarEnhancements
 
-## TrailingSpaces
+### SublimeServer
+
+### SideBarEnhancements
+
+### TrailingSpaces
 ```
 // Setting
 "regexp": "　|[ \t]+"
