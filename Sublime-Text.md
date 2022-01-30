@@ -1,8 +1,8 @@
 # Sublime Text 4
 
 1. Download Sublime Text https://www.sublimetext.com/
-1. Install Package Control
-2. Install Package
+1. `Ctrl + P` Install Package Control
+2. `Ctrl + P` Install Package
 
 ## Japanize
 	alt n b
