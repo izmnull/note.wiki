@@ -12,3 +12,11 @@
 ## ConvertToUTF8
 
 ## Emmet
+
+## SideBarEnhancements
+
+## TrailingSpaces
+```
+// Setting
+"regexp": "　|[ 	\t]+"
+```
