@@ -5,10 +5,9 @@
 2. `Ctrl + P` Install Package
 
 ## Japanize
-	alt n b
-	mkdir Default
-	.jp Files to Default
-	Delete .jp
+- `ALT N B` -> `mkdir Default`
+- `/Japanize` `.jp` Files to `Default`
+- Delete `.jp` file extension
 
 ## ConvertToUTF8
 
