@@ -18,5 +18,5 @@
 ## TrailingSpaces
 ```
 // Setting
-"regexp": "　|[ 	\t]+"
+"regexp": "　|[ \t]+"
 ```
