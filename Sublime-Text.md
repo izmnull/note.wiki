@@ -31,14 +31,40 @@
 
 ### SideBarEnhancements
 
+### Terminal
+
 ### TrailingSpaces
 ```
 // Setting
 "regexp": "　|[ \t]+"
 ```
 
-## TypeScript
+### TypeScript
 https://github.com/microsoft/TypeScript-Sublime-Plugin
 - `ALT N B` -> `mkdir TypeScript`
 
 `git clone --depth 1 https://github.com/Microsoft/TypeScript-Sublime-Plugin.git`
+
+## KeyBind
+```
+[
+    {
+        // 対象ファイルのフォルダを開く
+        "keys": ["ctrl+shift+e"],
+        "command": "open_dir",
+        "args": {
+          "dir": "$file_path"
+        }
+    },
+    {
+        // ターミナルを開く
+        "keys": ["ctrl+shift+alt+t"],
+        "command": "open_terminal_project_folder"
+    },
+    {
+        // Emmet で囲む
+        "keys": ["shift+tab"],
+        "command": "emmet_wrap_with_abbreviation"
+    }
+]
+```
