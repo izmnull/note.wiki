@@ -32,7 +32,21 @@
 ### SideBarEnhancements
 
 ### SublimeLinter
-### SublimeLinter-
+```
+{
+    "linters": {
+        "eslint": {
+            "@disable": false,
+            "args": [
+                "--config",
+                "C:\\Users\\${Name}\\Documents\\MyResource\\eslintrc.json"
+            ]
+        }
+    }
+}
+```
+
+### SublimeLinter-eslint
 
 ### Terminal
 
