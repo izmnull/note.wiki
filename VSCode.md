@@ -5,6 +5,8 @@ https://azure.microsoft.com/ja-jp/products/visual-studio-code/
 ### Japanese
 [Extensions] Japanese Language Pack for VS Code
 
+### Live Server
+
 ## Tip
 - Markdown Preview
 `CTRL + K V`
