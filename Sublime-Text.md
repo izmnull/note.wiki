@@ -9,6 +9,18 @@
 - `/Japanize` `.jp` Files to `Default`
 - Delete `.jp` file extension
 
+## Build
+### Node
+```
+{
+    "cmd": ["echo", "Build in Node $file", "&&", "node", "$file"],
+    "selector": "source.js",
+    "shell": "true",
+    // "utf-8", "cp932"
+    "encoding": "utf-8"
+}
+```
+
 ## Packages
 ### ConvertToUTF8
 
@@ -24,3 +36,9 @@
 // Setting
 "regexp": "　|[ \t]+"
 ```
+
+## TypeScript
+https://github.com/microsoft/TypeScript-Sublime-Plugin
+- `ALT N B` -> `mkdir TypeScript`
+
+`git clone --depth 1 https://github.com/Microsoft/TypeScript-Sublime-Plugin.git`
