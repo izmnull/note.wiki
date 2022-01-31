@@ -31,6 +31,9 @@
 
 ### SideBarEnhancements
 
+### SublimeLinter
+### SublimeLinter-
+
 ### Terminal
 
 ### TrailingSpaces
