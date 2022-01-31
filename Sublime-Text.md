@@ -49,6 +49,8 @@
 ### SublimeLinter-eslint
 
 ### Terminal
+Default (Windows).sublime-keymap
+`// { "keys": ["ctrl+shift+t"], "command": "open_terminal" },`
 
 ### TrailingSpaces
 ```
