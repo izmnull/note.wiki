@@ -1,11 +1,41 @@
 # Visual Studio Code
 https://azure.microsoft.com/ja-jp/products/visual-studio-code/
 
+## Setting
+```
+{
+    "editor.autoIndent": "brackets",
+    "editor.renderWhitespace": "boundary",
+    "eslint.alwaysShowStatus": true,
+    "eslint.codeAction.showDocumentation": {
+        "enable": true
+    },
+    "eslint.options": {
+        "extensions": [".js", ".vue"],
+        "overrideConfigFile": "C:/Users/${NAME}/Documents/MyResource/eslintrc.json"
+    }
+}
+```
+
+## KeyBind
+```
+{
+  "key": "shift+tab",
+  "command": "editor.emmet.action.wrapWithAbbreviation"
+}
+```
+
 ## Extension
 ### Japanese
 [Extensions] Japanese Language Pack for VS Code
 
 ### Live Server
+
+### Live Sass Compiler
+
+### ESLint
+
+`npm install -g eslint`
 
 ## Tip
 - Markdown Preview
