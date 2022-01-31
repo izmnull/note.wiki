@@ -1,6 +1,9 @@
-# Tip
+# Deprecation
 ## node-sass
 https://www.npmjs.com/package/node-sass
 ```
 Warning: LibSass and Node Sass are deprecated. While they will continue to receive maintenance releases indefinitely, there are no plans to add additional features or compatibility with any new CSS or Sass features. Projects that still use it should move onto Dart Sass.
 ```
+
+## @import
+https://crestadesign.org/sass-import/
