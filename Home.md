@@ -16,4 +16,4 @@ https://crestadesign.org/sass-import/
 2. `nodebrew install vXX.XX.X` or `stable | latest`
 3. `nodebrew use vXX.XX.X`
 4. `mkdir -p ~/.nodebrew/src`
-5. `nodebrew setup` -> `export...`
+5. `nodebrew setup` -> `export...` to .bash_profile 
