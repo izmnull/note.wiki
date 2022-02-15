@@ -10,3 +10,10 @@ Warning: LibSass and Node Sass are deprecated. While they will continue to recei
 https://crestadesign.org/sass-import/
 
 -> @use
+
+## MAC NodeJS
+1. `homebrew install nodebrew`
+2. `nodebrew install vXX.XX.X` or `stable | latest`
+3. `nodebrew use vXX.XX.X`
+4. `mkdir -p ~/.nodebrew/src`
+5. `nodebrew setup` -> `export...`
