@@ -1,1 +1,4 @@
-tdb
+webpack
+Sass
+React
+TypeScript
