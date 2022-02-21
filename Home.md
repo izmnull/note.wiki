@@ -2,6 +2,7 @@
 - webpack
   - HTML
     - HTMLHint
+    - EJS
   - CSS
     - Prettier
     - Sass
@@ -12,7 +13,9 @@
     - Prettier
     - ESLint
     - Vue
+      - Nuxt
     - React
+      - Next
   - webpack-dev-server
 
 # Deprecation
