@@ -10,12 +10,14 @@
     - PostCSS
     - Stylelint
   - JS
+    - TypeScript
     - Prettier
     - ESLint
     - Vue
       - Nuxt
     - React
       - Next
+    - Jest
   - webpack-dev-server
 
 # Deprecation
