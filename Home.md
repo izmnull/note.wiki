@@ -1,5 +1,5 @@
 # Web Site Development
-- webpack
+- webpack | Vite
   - HTML
     - HTMLHint
     - EJS
@@ -20,7 +20,7 @@
     - Jest
   - webpack-dev-server
   - express
-    - nginx
+    - nginx　| Apache
 
 # Deprecation
 ## node-sass
