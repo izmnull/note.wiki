@@ -19,6 +19,8 @@
       - Next
     - Jest
   - webpack-dev-server
+  - express
+    - nginx
 
 # Deprecation
 ## node-sass
