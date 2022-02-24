@@ -7,6 +7,7 @@
 - `npm run build` -> `tsc --build`
 
 ## tsconfig.js
+- document: https://www.typescriptlang.org/ja/tsconfig
 - build時にtsconfig.jsonを動的に生成する
 -- `"build": "node tsconfig.js && tsc --build"`
 ```
@@ -19,9 +20,3 @@ fs.writeFileSync("./tsconfig.json", JSON.stringify({
 }, null, 4));
 
 ```
-
-
-## tsconfig.json
-https://www.typescriptlang.org/ja/tsconfig
-
-## 
