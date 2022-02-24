@@ -9,7 +9,7 @@
 ## tsconfig.js
 - document: https://www.typescriptlang.org/ja/tsconfig
 - build時にtsconfig.jsonを動的に生成する
-    - `"build": "node tsconfig.js && tsc --build"`
+  - `"build": "node tsconfig.js && tsc --build"`
 ```
 // tsconfig.js
 // eslint-disable-next-line @typescript-eslint/no-var-requires
