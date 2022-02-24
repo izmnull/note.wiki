@@ -3,7 +3,7 @@
 
 # use
 - `npm i -D typescript`
-- set `tsconfig.json`
+- set `tsconfig.json` <- `npx tsc --init`
 - `npm run build` -> `tsc --build`
 
 ## tsconfig.js
