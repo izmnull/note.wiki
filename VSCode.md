@@ -32,6 +32,10 @@ https://azure.microsoft.com/ja-jp/products/visual-studio-code/
 ```
 
 ## Extension
+### ESLint
+### Hungry Delete
+`Ctrl+BackSpace`, `Ctrl+Delete`
+
 ### Japanese
 [Extensions] Japanese Language Pack for VS Code
 
@@ -39,7 +43,7 @@ https://azure.microsoft.com/ja-jp/products/visual-studio-code/
 
 ### Live Sass Compiler
 
-### ESLint
+
 
 `npm install -g eslint`
 
