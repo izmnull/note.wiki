@@ -22,6 +22,10 @@
   - express
     - nginx　| Apache
 
+# Tip
+一括インストール
+`npm i webpack webpack-cli webpack-dev-server -D`
+
 # Deprecation
 ## node-sass
 https://www.npmjs.com/package/node-sass
