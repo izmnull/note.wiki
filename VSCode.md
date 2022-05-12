@@ -33,15 +33,23 @@ https://azure.microsoft.com/ja-jp/products/visual-studio-code/
 
 ## Extension
 ### ESLint
-### Hungry Delete
-`Ctrl+BackSpace`, `Ctrl+Delete`
 
-### Japanese
+### Hungry Delete
+Remove Space, Tab `Ctrl+BackSpace`, `Ctrl+Delete`
+
+### Increment Selection
+Multiple Increment `Ctrl+Alt+i`
+
+### Incrementor
+Increment Number `Ctrl+[Select Number]+Up/Down`
+
+### Japanese Language Pack for VS Code
 [Extensions] Japanese Language Pack for VS Code
 
+### Live Sass Compiler
 ### Live Server
 
-### Live Sass Compiler
+
 
 
 
