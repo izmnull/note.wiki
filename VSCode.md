@@ -5,6 +5,7 @@ https://azure.microsoft.com/ja-jp/products/visual-studio-code/
 ```
 {
     "editor.autoIndent": "brackets",
+    "editor.formatOnPaste": true,
     "editor.renderWhitespace": "boundary",
     "eslint.alwaysShowStatus": true,
     "eslint.codeAction.showDocumentation": {
@@ -12,8 +13,13 @@ https://azure.microsoft.com/ja-jp/products/visual-studio-code/
     },
     "eslint.options": {
         "extensions": [".js", ".vue"],
-        "overrideConfigFile": "C:/Users/${NAME}/Documents/MyResource/eslintrc.json"
-    }
+        "overrideConfigFile": "C:/Users/Kazuya Izumiguchi/Documents/MyResource/eslintrc.json"
+    },
+    "liveServer.settings.donotShowInfoMsg": true,
+    "files.eol": "\n",
+    "editor.minimap.maxColumn": 50,
+    "editor.minimap.showSlider": "always",
+    "diffEditor.wordWrap": "off"
 }
 ```
 
