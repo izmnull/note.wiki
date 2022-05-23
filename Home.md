@@ -26,7 +26,7 @@
 https://slproweb.com/products/Win32OpenSSL.html
 
 ## mkcert
-https://github.com/FiloSottile/mkcertor [pre-built binaries](https://github.com/FiloSottile/mkcert/releases)
+https://github.com/FiloSottile/mkcert [pre-built binaries](https://github.com/FiloSottile/mkcert/releases)
 ```
 mkcert domain
 mkcert -install // ROOT CA
