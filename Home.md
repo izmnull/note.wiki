@@ -29,7 +29,7 @@ https://slproweb.com/products/Win32OpenSSL.html
 https://github.com/FiloSottile/mkcertor [pre-built binaries](https://github.com/FiloSottile/mkcert/releases)
 ```
 mkcert domain
-mkcert -install
+mkcert -install // ROOT CA
 ```
 
 # Tip
