@@ -25,6 +25,13 @@
 # Win/OpenSSL
 https://slproweb.com/products/Win32OpenSSL.html
 
+## mkcert
+https://github.com/FiloSottile/mkcertor [pre-built binaries](https://github.com/FiloSottile/mkcert/releases)
+```
+mkcert domain
+mkcert -install
+```
+
 # Tip
 一括インストール
 `npm i webpack webpack-cli webpack-dev-server -D`
