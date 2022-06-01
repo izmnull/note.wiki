@@ -32,9 +32,27 @@ mkcert domain
 mkcert -install // ROOT CA
 ```
 
+
 # Tip
 一括インストール
 `npm i webpack webpack-cli webpack-dev-server -D`
+
+引数渡し
+```
+"test3": "cross-var echo username is $npm_config_name Taro",
+
+npm run test3 -name='Yamada'
+```
+
+コマンド名
+`$npm_lifecycle_event`
+
+pre, post
+```
+prebuild
+build
+postbuild
+```
 
 # Deprecation
 ## node-sass
