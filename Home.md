@@ -47,6 +47,12 @@ npm run test3 -name='Yamada'
 コマンド名
 `$npm_lifecycle_event`
 
+```
+    "serve": "cross-var npx webpack -w --env path=$npm_config_paths",
+                                                       ^
+    "build:namenamename": "npm run serve -paths=${npm_lifecycle_event}"
+```
+
 pre, post
 ```
 prebuild
