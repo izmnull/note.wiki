@@ -13,7 +13,7 @@
     - TypeScript
     - Prettier
     - ESLint
-    - Vue
+    - Vue3/2
       - Nuxt
     - React
       - Next
