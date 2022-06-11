@@ -1,6 +1,6 @@
 キモイ
 ```
-(async function () {
+(async () => {
     console.log(1);
 
     await new Promise((resolve) => {
